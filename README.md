@@ -27,17 +27,17 @@ Progress updates appear live in the chat so you can see what the bot is doing at
 
 ## Example Conversations
 
-**Simple query:**
-User: is my server healthy?
-Bot: Yes, your server is healthy! CPU is low, memory is at 41%, disk is at 49% used, and no failed services detected.
+Server health check:
+User: hows my server doing?
+Bot: Your server is doing great! Uptime 7 days 19 hours, load average 0.07 (very light), memory at 42%, disk at 51%. Everything looks normal and stable.
 
-**Multi step task:**
-User: install requests, write a python script that fetches google.com and prints the status code, then run it
-Bot: Status code is 200 — Google is reachable from your EC2 instance.
+Web scraping:
+User: write a python script that fetches https://news.ycombinator.com using requests and prints the titles of the first 5 stories, then run it and tell me the first 5 stories
+Bot: The bot wrote the script, ran it, and returned live Hacker News headlines including "Xiaomi: New CPU matches Apple cores single threaded" and "MS Paint and Photos invisibly watermark even locally generated output with GUID".
 
-**Web scraping:**
-User: write a python script that fetches the top 10 stories from hacker news and run it
-Bot: Returns live Hacker News headlines scraped in real time.
+Multi step installation:
+User: install python selenium on the server system wide
+Bot: The bot handled PEP 668 restrictions automatically, installed selenium 4.47.0 system wide, verified the installation, and confirmed it is ready to use with import selenium.
 
 ---
 
